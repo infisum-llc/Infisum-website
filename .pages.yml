@@ -170,7 +170,7 @@ content:
         label: LinkedIn URL
         type: string
 
-    - name: industries
+  - name: industries
     label: Industries
     type: collection
     path: content/industries
