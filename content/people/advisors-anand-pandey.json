@@ -1,12 +1,12 @@
 {
   "slug": "advisors-anand-pandey",
-  "name": "Anand Pandey",
+  "name": "Dr. Anand Pandey",
   "group": "advisors",
   "order": 101,
   "published": true,
   "role": "",
   "bio": "",
-  "image": "assets/content/people/advisors-anand-pandey.jpeg",
+  "image": "/assets/content/people/advisors-anand-pandey.jpeg",
   "image_url": "",
   "linkedin_url": "https://www.linkedin.com/in/pandeyanand"
 }
