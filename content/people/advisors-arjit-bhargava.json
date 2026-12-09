@@ -1,12 +1,12 @@
 {
   "slug": "advisors-arjit-bhargava",
-  "name": "Arjit Bhargava",
+  "name": "Mr. Arjit Bhargava",
   "group": "advisors",
   "order": 90,
   "published": true,
   "role": "",
   "bio": "",
-  "image": "assets/content/people/advisors-arjit-bhargava.jpeg",
+  "image": "/assets/content/people/advisors-arjit-bhargava.jpeg",
   "image_url": "",
   "linkedin_url": "https://www.linkedin.com/in/arjitbhargava/"
 }
