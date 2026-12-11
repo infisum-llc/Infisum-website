@@ -1,9 +1,10 @@
 {
-  "slug": "advisors-dr-megha-jain",
-  "name": "Dr. Megha Jain",
+  "slug": "advisors-mr-sakthi-vadivelu",
+  "name": "Mr. Sakthi Vadivelu",
   "group": "advisors",
-  "order": 87,
-  "published": false,
-  "image": "/assets/content/people/advisors-dr-megha-jain.jpeg",
-  "linkedin_url": "https://www.linkedin.com/in/dr-megha-jain-2a480752/"
+  "order": 12,
+  "published": true,
+  "role": "Technology Advisor",
+  "image": "/assets/content/1516258041349.jpeg",
+  "linkedin_url": "https://www.linkedin.com/in/sakthikv/"
 }
